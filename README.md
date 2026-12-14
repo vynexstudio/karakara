@@ -1,6 +1,6 @@
 # KARAKARÁ – TAMBA-HY
 
-Site institucional do **Karakará Tamba-hy, Protobosque Druídico de Tambaú – Brasil**: uma semente de protobosque druídico em formação em Tambaú, São Paulo, com biblioteca introdutória sobre festivais sazonais, mitologia celta e galesa, Lar Sagrado e druidismo contemporâneo.
+Site institucional do **Karakará Tamba-hy, Protobosque Druídico de Tambaú – Brasil**: uma semente de protobosque druídico em formação em Tambaú, São Paulo, com textos simples sobre as festas das estações, histórias antigas e o Druidismo vivido aqui, em linguagem fácil de entender.
 
 ## Identidade visual
 
@@ -24,4 +24,4 @@ O site é estático e não exige build. Para publicar com GitHub Pages:
 
 ## Nota editorial e de transparência
 
-O conteúdo diferencia fontes históricas, tradições modernas e interpretações próprias do projeto. O Karakará está em formação, a partir de estudo e prática pessoal em Tambaú. A menção à ADF e à IWOD indica estudo e diálogo: não implica reconhecimento, parceria, certificado ou filiação formal. Qualquer vínculo institucional será anunciado somente após confirmação oficial.
+O Karakará está em formação, a partir de estudo e prática em Tambaú. Os textos são próprios, em linguagem simples e acolhedora, e não citam órgãos nem vínculos formais por enquanto.
