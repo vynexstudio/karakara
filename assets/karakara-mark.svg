@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none" stroke="#d9c58e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="150" cy="150" r="137"/><path d="M68 182 Q77 118 122 77 Q145 56 166 74 Q196 97 205 147 Q210 175 232 191"/><path d="M83 176 Q111 162 130 133 Q145 110 163 92 Q171 121 164 150 Q154 183 123 203"/><path d="M123 203 Q151 195 171 173 Q188 155 196 126"/><path d="M130 134 L100 118 M145 112 L128 83 M163 92 L171 63 M179 112 L208 99"/><path d="M112 185 Q90 194 75 214 M124 202 Q111 220 107 238 M142 195 Q145 220 158 239"/><path d="M150 223 L150 261 M129 241 L150 223 L171 241"/><path d="M133 255 L150 235 L167 255"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Brasão do KARAKARÁ DRUID PROTOGROVE – TAMBA-HY</title><desc id="desc">Selo circular com um carcará estilizado de perfil, o símbolo Awen e ramos botânicos.</desc>
+<g fill="none" stroke="#d9c58e" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="300" cy="300" r="278" stroke-width="5"/><circle cx="300" cy="300" r="258" stroke-width="1.8"/>
+<path d="M300 45v22M300 533v22M45 300h22M533 300h22" stroke-width="3"/>
+<!-- carcará: cabeça, bico curvo e pescoço -->
+<path stroke-width="8" d="M183 330c-4-42 12-91 48-126 31-30 77-43 117-27 28 11 46 35 48 62 2 22-7 39-22 52l-34 18c-12 7-18 18-18 32v45c0 39-20 68-57 82l-62 23c-20 8-41-7-39-29 2-21 14-38 34-50l26-17c-22-9-36-29-41-65z"/>
+<path stroke-width="7" d="M376 180c20-7 43-2 55 12 9 11 7 25-4 33-9 7-24 8-37 4l-27-8"/>
+<path stroke-width="6" d="M408 224c22 2 38 12 48 29-22 2-41-3-55-16"/>
+<path stroke-width="5" d="M344 184c-10 16-12 34-7 52M367 197c-4 14-2 27 7 38"/>
+<circle cx="365" cy="190" r="5" fill="#d9c58e" stroke="none"/>
+<!-- asa e penas -->
+<path stroke-width="6" d="M205 333c34-24 73-49 113-82 20-17 35-35 46-54M217 357c39-17 75-39 106-66M235 383c37-12 69-30 98-52M254 407c31-8 57-21 81-38"/>
+<!-- peito e cauda -->
+<path stroke-width="7" d="M254 421c-15 30-31 57-48 83M280 427c-5 28-5 52 1 76M310 413c7 27 19 48 37 65"/>
+<!-- Awen na base -->
+<path stroke-width="7" d="M300 470v67M300 537l-47 39M300 537l47 39M300 537V577"/>
+<path stroke-width="5" d="M253 576l-12 2 5-12M347 576l12 2-5-12M300 577l-8 9"/>
+<!-- ramos laterais -->
+<path stroke-width="4" d="M128 394c-27-34-37-76-29-119m29 119c-4-27-1-54 10-79m-10 79c-20-12-34-29-43-51m43 51c-2-22 5-43 20-62m-20 62c-16-3-30-11-42-24"/>
+<path stroke-width="4" d="M472 394c27-34 37-76 29-119m-29 119c4-27 1-54-10-79m10 79c20-12 34-29 43-51m-43 51c2-22-5-43-20-62m20 62c16-3 30-11 42-24"/>
+<path stroke-width="3" d="M99 275l-19-8 4 21M113 315l-20-2 12 17M501 275l19-8-4 21M487 315l20-2-12 17"/>
+</g></svg>
