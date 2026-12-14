@@ -5,7 +5,7 @@ Site institucional do **Karakará Tamba-hy, Protobosque Druídico de Tambaú –
 ## Identidade visual
 
 - `assets/brasao-karakara-colorido.svg`: brasão principal, colorido — carcará sobre a pedra, carvalho, rio com cachoeira, Tambaú ao nascer do sol, nós celtas, tríscele, triquetra e lua tríplice. As cores do site vêm dele: verde profundo, dourado, azul do rio e pergaminho.
-- `assets/brasao-karakara-preto-branco.svg`: selo em preto e branco — carcará estilizado, três raios, luas crescentes, folhas de carvalho e triquetra. Usado no cabeçalho, no favicon e no rodapé.
+- `assets/brasao-karakara-preto-branco.svg`: selo em dourado sobre fundo transparente — carcará estilizado, três raios, luas crescentes, folhas de carvalho e triquetra. Usado sobre o verde profundo no cabeçalho, no favicon e no rodapé. Os dois brasões têm fundo transparente e se integram ao layout sem quadrado branco.
 - `assets/karakara-mark.svg`: marca vetorial provisória anterior, mantida no repositório como registro.
 
 ## Publicação
