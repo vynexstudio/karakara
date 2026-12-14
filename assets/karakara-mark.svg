@@ -1,23 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
-<title id="title">Brasão do KARAKARÁ DRUID PROTOGROVE – TAMBA-HY</title><desc id="desc">Selo circular com um carcará estilizado de perfil, o símbolo Awen e ramos botânicos.</desc>
-<g fill="none" stroke="#d9c58e" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="300" cy="300" r="278" stroke-width="5"/><circle cx="300" cy="300" r="258" stroke-width="1.8"/>
-<path d="M300 45v22M300 533v22M45 300h22M533 300h22" stroke-width="3"/>
-<!-- carcará: cabeça, bico curvo e pescoço -->
-<path stroke-width="8" d="M183 330c-4-42 12-91 48-126 31-30 77-43 117-27 28 11 46 35 48 62 2 22-7 39-22 52l-34 18c-12 7-18 18-18 32v45c0 39-20 68-57 82l-62 23c-20 8-41-7-39-29 2-21 14-38 34-50l26-17c-22-9-36-29-41-65z"/>
-<path stroke-width="7" d="M376 180c20-7 43-2 55 12 9 11 7 25-4 33-9 7-24 8-37 4l-27-8"/>
-<path stroke-width="6" d="M408 224c22 2 38 12 48 29-22 2-41-3-55-16"/>
-<path stroke-width="5" d="M344 184c-10 16-12 34-7 52M367 197c-4 14-2 27 7 38"/>
-<circle cx="365" cy="190" r="5" fill="#d9c58e" stroke="none"/>
-<!-- asa e penas -->
-<path stroke-width="6" d="M205 333c34-24 73-49 113-82 20-17 35-35 46-54M217 357c39-17 75-39 106-66M235 383c37-12 69-30 98-52M254 407c31-8 57-21 81-38"/>
-<!-- peito e cauda -->
-<path stroke-width="7" d="M254 421c-15 30-31 57-48 83M280 427c-5 28-5 52 1 76M310 413c7 27 19 48 37 65"/>
-<!-- Awen na base -->
-<path stroke-width="7" d="M300 470v67M300 537l-47 39M300 537l47 39M300 537V577"/>
-<path stroke-width="5" d="M253 576l-12 2 5-12M347 576l12 2-5-12M300 577l-8 9"/>
-<!-- ramos laterais -->
-<path stroke-width="4" d="M128 394c-27-34-37-76-29-119m29 119c-4-27-1-54 10-79m-10 79c-20-12-34-29-43-51m43 51c-2-22 5-43 20-62m-20 62c-16-3-30-11-42-24"/>
-<path stroke-width="4" d="M472 394c27-34 37-76 29-119m-29 119c4-27 1-54-10-79m10 79c20-12 34-29 43-51m-43 51c2-22-5-43-20-62m20 62c16-3 30-11 42-24"/>
-<path stroke-width="3" d="M99 275l-19-8 4 21M113 315l-20-2 12 17M501 275l19-8-4 21M487 315l20-2-12 17"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="t d">
+<title id="t">Brasão KARAKARÁ DRUID PROTOGROVE – TAMBA-HY</title>
+<desc id="d">Selo circular minimalista com a cabeça e o corpo de um carcará, o Awen e dois ramos.</desc>
+<g fill="none" stroke="#d8c38c" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="300" cy="300" r="278" stroke-width="5"/>
+  <circle cx="300" cy="300" r="260" stroke-width="1.5"/>
+  <path d="M300 42v22M300 536v22M42 300h22M536 300h22" stroke-width="3"/>
+  <!-- Perfil reconhecível do carcará -->
+  <path stroke-width="9" d="M190 390c-9-30-10-68 1-105 13-43 42-78 82-96 35-16 75-15 105 3 22 13 37 33 40 57 3 22-7 41-25 54-13 10-31 15-51 17-8 1-15 6-17 14-5 20-4 42 4 62"/>
+  <!-- Crista curta característica -->
+  <path stroke-width="7" d="M264 190l-12-29 28 18M287 181l-2-31 23 25M310 178l9-27 14 29"/>
+  <!-- Bico forte e curvo -->
+  <path stroke-width="8" d="M405 226c25-10 52-6 67 8-8 17-25 27-48 28l-31-4"/>
+  <path stroke-width="5" d="M420 246l39-1"/>
+  <!-- Olho -->
+  <circle cx="385" cy="211" r="6" fill="#d8c38c" stroke="none"/>
+  <!-- Asa -->
+  <path stroke-width="7" d="M205 326c34-27 75-47 116-74 22-15 40-34 53-55M211 352c42-20 80-43 113-70M224 377c38-12 72-29 104-50"/>
+  <!-- Peito, cauda e pernas -->
+  <path stroke-width="8" d="M245 390c-15 27-31 50-51 70M273 399c-2 23 1 43 9 61M305 392c12 23 28 41 48 54"/>
+  <path stroke-width="6" d="M276 455v27m42-29v29M264 483h26m16-1h26"/>
+  <!-- Awen central, abaixo da ave -->
+  <path stroke-width="7" d="M300 470v75M300 545l-42 35M300 545l42 35M300 545v35"/>
+  <!-- Ramos discretos e simétricos -->
+  <path stroke-width="4" d="M122 404c-24-36-32-75-24-116m24 116c-4-25-1-48 9-70m-9 70c-18-12-31-27-39-47m39 47c-1-20 5-39 18-56"/>
+  <path stroke-width="4" d="M478 404c24-36 32-75 24-116m-24 116c4-25 1-48-9-70m9 70c18-12 31-27 39-47m-39 47c1-20-5-39-18-56"/>
+</g>
+</svg>
