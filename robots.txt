@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vynexstudio.github.io/karakara/sitemap.xml
